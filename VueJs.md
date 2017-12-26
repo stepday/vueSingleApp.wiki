@@ -1,1 +1,1 @@
-Welcome to the vueSingleApp wiki!
+[VueJs官方文档](https://cn.vuejs.org/v2/guide/index.html)
